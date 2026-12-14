@@ -15,8 +15,8 @@ export function renderCheckoutHeader() {
     <div class="header-content">
       <div class="checkout-header-left-section">
         <a href="amazon.html">
-          <img class="amazon-logo" src="images/amazon-logo.png">
-          <img class="amazon-mobile-logo" src="images/amazon-mobile-logo.png">
+          <span class="site-logo">ShopClone</span>
+        <span class="site-mobile-logo">SC</span>
         </a>
       </div>
 

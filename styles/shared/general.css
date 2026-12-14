@@ -99,3 +99,20 @@ select:focus,
 input:focus {
   outline: 2px solid rgb(255, 153, 0);
 }
+/* Portfolio disclaimer pinned to the bottom of every page */
+.project-disclaimer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 6px 12px;
+  background-color: rgb(33, 33, 33);
+  color: white;
+  font-size: 13px;
+  text-align: center;
+}
+
+body {
+  padding-bottom: 32px;
+}
